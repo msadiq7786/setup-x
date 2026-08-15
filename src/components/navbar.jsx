@@ -4,7 +4,7 @@ import { BriefcaseBusiness, Github, Loader2 } from "lucide-react";
 import { useGitHubStars } from "@/hooks/use-github";
 
 export default function Navbar() {
-  const { stars, loading } = useGitHubStars("msadiq7786/readme-git");
+  const { stars, loading } = useGitHubStars("msadiq7786/setup-x");
   return (
     <nav className="sticky top-0 z-50 w-full border-b border-white/5 bg-neutral-950/50 backdrop-blur-md">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6 lg:px-8">
